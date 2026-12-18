@@ -14,8 +14,7 @@ class ResearchResponse(BaseModel):
     summary: str
     sources: list[str]
     tool_used:list[str]
-
-
+    
 llm = ChatGoogleGenerativeAI(model="gemini-3.1-flash-lite", thinking_level="low")
 parser = PydanticOutputParser(pydantic_object=ResearchResponse)
 
