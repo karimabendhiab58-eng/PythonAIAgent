@@ -14,4 +14,4 @@ A Python AI research assistant built with **LangChain** and **Google Gemini** (`
 - `main.py` — Agent setup, prompt, and terminal entry point
 - `tools.py` — Custom tools (DuckDuckGo search, Wikipedia, file saver)
 - `requirements.txt` — Python dependencies
-- `.env.example` — Local API key file ()
+- `.env.example` — Local API key file
