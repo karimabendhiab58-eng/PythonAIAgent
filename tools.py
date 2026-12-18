@@ -1,5 +1,5 @@
 from langchain_community.tools import WikipediaQueryRun, DuckDuckGoSearchRun
-from langchain_community.utilities import WikipediaAPIWrapper
+from langchain_community.utilities import DuckDuckGoSearchAPIWrapper, WikipediaAPIWrapper
 from langchain_core.tools import Tool
 from datetime import datetime
 import json
@@ -64,7 +64,7 @@ save_tool = Tool(
 
 
 
-search = DuckDuckGoSearchRun()
+search = DuckDuckGoSearchRun(api_wrapper=DuckDuckGoSearchAPIWrapper(region="us-en"))
 search_tool = Tool(
     name = "search", 
     func = search.run,
